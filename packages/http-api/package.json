@@ -11,7 +11,7 @@
 	},
 	"dependencies": {
 		"common": "*",
-		"optimus-ddb-client": "2.0.0",
-		"zod": "^3.24.1"
+		"optimus-ddb-client": "^3.0.0",
+		"zod": "^4.6.7"
 	}
 }

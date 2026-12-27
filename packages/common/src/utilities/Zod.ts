@@ -40,7 +40,7 @@ export const gameEventTypeZod = z.union([
 
 export const gameEventZod = z.strictObject({
 	lobbyId: lobbyIdZod,
-	eventId: z.string().ulid(),
+	eventId: z.ulid(),
 	type: gameEventTypeZod,
 	playerName: playerNameZod,
 	playerHue: playerHueZod,
@@ -62,7 +62,7 @@ export const wsUpdateRequestDataZod = z.strictObject({
 	clearVotePlayerIndex: z.optional(z.boolean())
 })
 
-export function zodValidate<T extends z.ZodTypeAny>(params: {
+export function zodValidate<T extends z.ZodType>(params: {
 	schema: T,
 	data: any,
 	errorMapping?: (e: z.ZodError) => Error
