@@ -29,10 +29,11 @@ region)
 
 #### Build & Deployment
 
-1. `npm run build -w common` (only necessary on first build or when editing common package)
-2. `npm run start -w cdk` (this will create a CloudFormation stack in your AWS account called "Grid" containing all the
+1. `npm run start -w cdk` (this will create a CloudFormation stack in your AWS account called "Grid" containing all the
 app's infrastructure)
-3. The app is hosted at the `Grid.WebsiteUrl` from the output of the previous command
+2. The app is hosted at the `Grid.WebsiteUrl` from the output of the previous command
+
+Optionally run `npm run typecheck` to typecheck all packages without emitting JavaScript.
 
 #### Building webapp locally
 

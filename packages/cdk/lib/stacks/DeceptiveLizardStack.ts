@@ -183,7 +183,7 @@ export class DeceptiveLizardStack extends cdk.Stack {
 		const websiteAsset = new AssetWithBuild(this, "WebsiteAsset", {
 			path: "../webapp",
 			build: (exec, outputDir) => {
-				exec("npx react-scripts build --color=always", {
+				exec("npx vite build", {
 					env: { BUILD_PATH: outputDir },
 				})
 				exec(`rm -f ${outputDir}/config.json`)

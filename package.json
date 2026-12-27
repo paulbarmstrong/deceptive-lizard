@@ -2,11 +2,18 @@
 	"name": "deceptive-lizard-workspace",
 	"version": "1.0.0",
 	"license": "Unlicense",
+	"scripts": {
+		"typecheck": "npm run typecheck --workspaces --if-present"
+	},
 	"workspaces": [
 		"packages/cdk",
 		"packages/common",
 		"packages/http-api",
 		"packages/webapp",
 		"packages/ws-api"
-	]
+	],
+	"devDependencies": {
+		"typescript": "npm:@typescript/typescript6@^6.0.2",
+		"@typescript/native": "npm:typescript@^7.1.2"
+	}
 }

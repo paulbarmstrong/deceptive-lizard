@@ -2,10 +2,10 @@
 	"name": "common",
 	"version": "1.0.0",
 	"license": "Unlicense",
-	"main": "dist/index",
-	"typings": "dist/index",
+	"main": "src/index.ts",
+	"typings": "src/index.ts",
 	"scripts": {
-		"build": "tsc"
+		"typecheck": "tsc --noEmit"
 	},
 	"dependencies": {
 		"lodash": "^4.17.21",
